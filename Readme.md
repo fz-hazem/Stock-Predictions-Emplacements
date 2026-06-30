@@ -1,6 +1,3 @@
-Once you provide those details, I can fill in the specifics for you. In the meantime, here is the structure I recommend for a professional repository:
-
-Markdown
 # Project Title
 
 A brief, high-level summary of what the project does and the value it brings.
